@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 
-namespace DataVirtualization
+namespace Sgs.Virtualization.DataVirtualization
 {
     /// <summary>
     /// Represents a provider of collection details.
