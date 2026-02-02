@@ -3,5 +3,11 @@
     <TargetFramework>netstandard2.0</TargetFramework>
     <OutputType>Library</OutputType>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <PackageId>Sgs.Virtualization</PackageId>
+    <Version>1.0.0.0</Version>
+    <Title>SGS Virtualisierung</Title>
+    <Authors>SGS Griep Meerwinck GmbH</Authors>
+    <Description>Library fuer das virtualisierte Laden von Daten in Listen via Paging</Description>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
   </PropertyGroup>
 </Project>
