@@ -1,16 +1,15 @@
 ﻿using System.Reflection;
-using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 
 // General Information about an assembly is controlled through the following 
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("DataVirtualization")]
-[assembly: AssemblyDescription("")]
+[assembly: AssemblyTitle("SGS Virtualisierung")]
+[assembly: AssemblyDescription("Library fuer das virtualisierte Laden von Daten in Listen via Paging")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("Microsoft")]
-[assembly: AssemblyProduct("DataVirtualization")]
-[assembly: AssemblyCopyright("Copyright © Microsoft 2009")]
+[assembly: AssemblyCompany("SGS Griep Meerwinck GmbH")]
+[assembly: AssemblyProduct("SGS Virtualisierung")]
+[assembly: AssemblyCopyright("Copyright © SGS Griep Meerwinck GmbH")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
