@@ -6,7 +6,7 @@ using System.Linq;
 
 #endregion
 
-namespace DataVirtualization
+namespace Sgs.Virtualization.DataVirtualization
 {
     public class DataPage<T> where T : class
     {

@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel;
 
-namespace DataVirtualization
+namespace Sgs.Virtualization.DataVirtualization
 {
     public class DataWrapper<T> : INotifyPropertyChanged where T : class
     {

@@ -7,7 +7,7 @@ using System.ComponentModel;
 using System.Threading;
 using System.Collections;
 
-namespace DataVirtualization
+namespace Sgs.Virtualization.DataVirtualization
 {
     /// <summary>
     /// Derived VirtualizatingCollection, performing loading asychronously.
